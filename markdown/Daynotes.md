@@ -1,8 +1,13 @@
 ## Table Of Contents
 
-- [January](https://shared.frankmcpherson.net/markdown/Daynotes.md#january-2026)
-- [February](https://shared.frankmcpherson.net/markdown/Daynotes.md#february-2026)
-- [March](https://shared.frankmcpherson.net/markdown/Daynotes.md#march-2026)
+| January – June | July – December |
+| --- | --- |
+| [January](https://shared.frankmcpherson.net/markdown/Daynotes.md#january-2026) | [July](https://shared.frankmcpherson.net/markdown/Daynotes.md#july-2026) |
+| [February](https://shared.frankmcpherson.net/markdown/Daynotes.md#february-2026) | [August](https://shared.frankmcpherson.net/markdown/Daynotes.md#august-2026) |
+| [March](https://shared.frankmcpherson.net/markdown/Daynotes.md#march-2026) | [September](https://shared.frankmcpherson.net/markdown/Daynotes.md#september-2026) |
+| [April](https://shared.frankmcpherson.net/markdown/Daynotes.md#april-2026) | [October](https://shared.frankmcpherson.net/markdown/Daynotes.md#october-2026) |
+| [May](https://shared.frankmcpherson.net/markdown/Daynotes.md#may-2026) | [November](https://shared.frankmcpherson.net/markdown/Daynotes.md#november-2026) |
+| [June](https://shared.frankmcpherson.net/markdown/Daynotes.md#june-2026) | [December](https://shared.frankmcpherson.net/markdown/Daynotes.md#december-2026) |
 
 ## January 2026
 
@@ -433,3 +438,77 @@
 
 ### October 27
 - I wrote [a blog post](https://frankmcpherson.blog/2026/10/26/boosting-xfinity-internet-speed.html) detailing my experience troubleshooting Xfinity's 1 Gbps Internet service.
+
+### October 30
+- [Bloom](https://play.google.com/store/apps/details?id=com.rrajath.grove) is an Emacs Org-mode app for Android.
+
+### October 31
+- Happy Halloween!
+
+## November 2026
+
+### November 1
+- [Modeorg.org](https://modeorg.org/about) is a tutorial for Emacs' Org mode. For some reason I continue to be fascinated by Emacs as a platform.
+
+### November 2
+- [Smalt](https://getsmalt.com/), talk to Claude Code.
+
+### November 3
+- The [Walk The Distance app](https://walkthedistanceapp.com/) has not been updated to switch an input source from Fitbit to Google Health, consequently my walk tracking is currently paused.
+- Thank God it's election day. I hope the text messages and commercials stop!
+
+### November 4
+- It was a blue wave across the country. Democrats will have to show the ability to govern over the next two years in order to complete the cleansing.
+
+### November 8
+- I worked with Claude yesterday to create a new version of the script we made earlier that converts this OPML file to markdown so that the resulting file appears in chronological order rather than the reverse chronological order you see here. This is most useful when viewing the file in a markdown editor and in Dave's new markdown web browser, BonBonWeb. [Click here](https://demo.bonbonweb.org/?url=http://shared.frankmcpherson.net/markdown/Daynotes.md) to see the result.
+- We also created a new script to convert PDF files to EPUB. I have some PDF files that do not display well on the Viwoods AIPaper Mini so I thought by converting them to EPUB that will make it easier to read because the EPUB reader reflows the text. Formatting is not perfect but the result is more legible. I uploaded the files to Readwise Books, which as a bonus means what I highlight is stored in Readwise and ends up in my Obsidian vault.
+- The above was triggered by my reading [an article](https://ironicsans.ghost.io/plex-but-make-it-books/) about [BookOrbit](https://bookorbit.app/), which is a self-hosted ebooks library. I now have an instance running in the homelab.  BookOrbit works with KOReader, which is an EPUB reader I have come across in the past, so I decided to install the version in the Viwoods App Store on my AIPaper Mini. BookOrbit can also send highlights to Readwise.
+- The instructions for setting up the integration between BookOrbit and KOReader required copying files from my Mac to the AIPaper Mini and to do that Claude led me to [OpenMTP](https://openmtp.ganeshrvel.com/).  We installed OpenMTP using Homebrew. You start the app then connect the AIPaper Mini, or other Android devices, to the Mac using a USB cable. What you see is a file manager with the Mac file system on the left and the Android file system on the right and you can drag and drop files to copy.
+
+### November 9
+- [This local wikipedia site](https://edjefferson.com/localwiki/) provides articles based on a geolocation.
+- Received an email notifying me that the [Walk The Distance app](https://walkthedistanceapp.com/) was updated to work with [Google Health](https://www.healthapp.google/), which replaced Fitbit for tracking walks. I installed the update and all of my queued up walks synced so that I [my now page](https://info.frankmcpherson.net/whatIsFrankDoing.opml) reflects the correct status. As a bonus, when I opened the app today I saw notice that app subscription is no longer needed unless I use Garmin as an input, which saves me some money!
+
+### November 12
+- We bought [the ecozy Brezzano Switch](https://frankmcpherson.blog/2026/11/11/in-which-he-discovers-coffee.html) coffee maker this week and I tried making a latte yesterday that was a fail. Not enough coffee flavor, thus I need more practice.
+
+### November 13
+- Today is the first day this season that I saw an outdoor temperature below 40 degrees when I came downstairs this morning, and there is a windchill. Forecasts for next week say daytime temps will be back in to the 50s and possibly low 60s. Average temp for today is 46 degrees.
+- I successfully made my first latte yesterday. I used less milk and a cup rather than a mug and I made sure the grounds were ground fine.
+
+### November 14
+- Viwoods has released the beta of version 3.16 of their software and [David @ TabletTech has an overview](https://youtu.be/ygUvUZ2Hap4?si=TZRfYcBrvfJGaFLx). Key new features are handwriting search, hyperlinks between notes/papers, and the ability to add notes to ToDos.
+
+### November 18
+- [Crosspoint 2.0](https://crosspointreader.com/) has been released. I need to install this on my X4.
+- [Dave has released BonBon](http://scripting.com/2026/11/18/140257.html), which is his markdown web browser. I downloaded and installed it on a Debian virtual desktop running in the home lab and wrote [a blog post](https://frankmcpherson.blog/2026/11/18/markdown-web-advances.html) about the experience.
+- [Life magazine](https://new.life.com/) has a digital reboot. I wonder whether it will last. Membership costs $149 per year and I don't see any ads.
+- I have not been able to repeat the process of making a good latte. The last two have not had enough coffee flavor and I think the Brezzano Switch may be running too much water for the two shot setting so today I am going to select the one shot setting and see how long it runs.
+
+### November 19
+- Viwoods update V3.16.4 is downloading to my AIPaper Mini. I am looking forward to finding out how handwriting search performs across the device.
+- I can tell this is a big update, installation is taking longer than for other updates.
+- The update just finished and the first thing I did was go to Paper and saw a notification that there is an update. Apparently Viwoods has made the separate functions independently updatable.
+- Next, I went to search and I see a notice saying I need to start Recognition across legacy notes. The feature is part of Language in settings, it looks like I can see progress on pages pending recognition. Changed recognition language to English, US. Note, current storage used is 38.32 GB out of 128 GB. 685 pages to be recognized. Plugged in the tablet to let it do its thing.
+
+### November 20
+- For some reason [Standby Pro](https://zetabitapps.com/standbymodepro) is not launching on my Pixel 10 when I put it on the wireless charger. It had been working fine all this time. Posted a note about this on reddit.
+
+### November 22
+- Installed Dia on my Macbook in lieu of Arc being sunset. I am hoping that my keyboard shortcuts and extensions continue to work. I can't figure out where my full size window keyboard shortcut was made. For now I will use full screen for my Drummer editing. Lost Little Arc or the ability to easily open links in another window. Lost Cmd+T to open tabs.
+- I don't like the fact that I have to learn new keyboard shortcuts.
+
+### November 23
+- It is as cold outside was was predicted, particularly because of the wind.
+- Watching and somewhat participating in [the markdown web experiment](http://scripting.com/2026/11/23/150103.html). If the point is to create a new web using markdown as the source for files, doesn't continued accommodation for HTML impede on progress toward that goal? My initial thoughts are that bridges that produce HTML and markdown are counter productive.
+
+### November 24
+- Early indication is that the new window wall of our living room is having an effect on temps in the house. The top floor is getting colder than in the past by at least a full degree so made a change to the heating schedule to keep the temp warmer about an hour longer at night.
+- [Ladybird](https://ladybird.org/) is a new browser rendering engine for Mac and Linux.
+
+## December 2026
+
+### December 1
+- The Great Lakes Water Authority is starting [the 14 mile road water main replacement project](https://www.glwater.org/cip-project/14-mile-replacement-project/) this month. The section being replaced is to our west and will disrupt traffic for the next couple of years.
+- Welcome to the first day of meterological winter!
